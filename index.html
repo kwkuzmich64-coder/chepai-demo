@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow" data-publish>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ЧЕПАЙ · уличная одежда, едет как на фото</title>
+<title>ЧЕПАЙ · одежда, которую не придётся возвращать</title>
 <meta name="description" content="Уличная одежда ЧЕПАЙ с доставкой по России: фото именно вашей вещи перед отправкой, состав и плотность ткани в карточке, размерная сетка до заказа, цена финальная.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="ЧЕПАЙ">
-<meta property="og:title" content="Одежда ЧЕПАЙ: едет как на фото">
+<meta property="og:title" content="ЧЕПАЙ: одежда, которую не придётся возвращать">
 <meta property="og:description" content="Фото именно вашей вещи перед отправкой. Состав и плотность ткани в карточке, размерная сетка до заказа, цена финальная при подтверждении.">
 <meta property="og:url" content="{{адрес сайта}}">
 <meta property="og:image" content="{{адрес сайта}}/assets/og.jpg">
@@ -24,7 +24,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23e4b45f%27/%3E%3Cpath d=%27M16 26c0-8 3-13 10-16-1 8-4 13-10 16z%27 fill=%27%231a1420%27/%3E%3Cpath d=%27M16 26c0-6-2-10-7-12 1 6 3 10 7 12z%27 fill=%27%231a1420%27 opacity=%27.6%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="vibe.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ClothingStore","name":"ЧЕПАЙ","description":"Уличная одежда с доставкой по России: фото именно вашей вещи перед отправкой, состав и плотность ткани в карточке, размерная сетка до заказа, цена финальная.","url":"{{адрес сайта}}","image":"{{адрес сайта}}/assets/og.jpg","telephone":"{{телефон}}","openingHours":"{{часы}}","areaServed":"Россия","priceRange":"от 2 400 ₽"}
+{"@context":"https://schema.org","@type":"ClothingStore","name":"ЧЕПАЙ","description":"Уличная одежда с доставкой по России: фото именно вашей вещи перед отправкой, состав и плотность ткани в карточке, размерная сетка до заказа, цена финальная.","url":"{{адрес сайта}}","image":"{{адрес сайта}}/assets/og.jpg","telephone":"{{телефон}}","openingHours":"Mo-Su 09:00-20:00","areaServed":"Россия","priceRange":"от 2 400 ₽"}
 </script>
 <style>
   /* ---- тема: шесть цветов, два шрифта (палитра В «слива + янтарь», тёмная тёплая) ---- */
@@ -63,6 +63,7 @@
   .bar__nav a { color: var(--v-ink); text-decoration: none; font-size: var(--v-t-sm); font-weight: 500; display: inline-flex; align-items: center; min-height: 44px; opacity: .82; transition: opacity .2s var(--v-ease-out), color .2s var(--v-ease-out); }
   .bar__nav a:hover { opacity: 1; color: var(--v-accent); }
   @media (max-width: 1000px) { .bar__nav { display: none; } }
+  .bar .v-btn { height: 26px; min-height: 26px; padding: 0 var(--v-3); font-size: .8rem; gap: .45em; }
   .bar__tel { text-decoration: none; font-weight: 500; font-size: var(--v-t-sm); color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
   @media (max-width: 700px) {
     .bar__tel { display: none; }
@@ -107,8 +108,9 @@
   .hero__copy .v-display { font-size: clamp(2.2rem, 1rem + 2.6vw, 3.5rem); max-width: 21ch; }
   .hero__copy .v-lede { margin-top: var(--v-5); color: var(--v-ink); max-width: 38ch; }
   .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
-  .v-page a.hero__tel { text-decoration: none; color: var(--v-accent-ink); font-size: var(--v-t-sm); font-weight: 500; display: inline-flex; align-items: center; min-height: 48px; gap: .35em; padding: 0 var(--v-5); background: #edb56e; border-radius: 999px; box-shadow: 0 10px 24px rgb(8 4 12 / .35); }
-  .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; text-decoration-color: rgb(36 22 8 / .45); }
+  .v-page a.hero__tel { text-decoration: none; color: #f7ede1; font-size: var(--v-t-sm); font-weight: 500; display: inline-flex; align-items: center; height: 48px; gap: .35em; padding: 0 var(--v-5); background: #6a2a3e; border-radius: 999px; box-shadow: 0 10px 24px rgb(8 4 12 / .35); }
+  .hero__cta .v-btn, .close__cta .v-btn, .sb__after .v-btn { height: 48px; padding-top: 0; padding-bottom: 0; }
+  .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; text-decoration-color: rgb(247 237 225 / .5); color: #f5c98a; }
   @media (max-height: 760px) and (min-width: 861px) { .hero__copy .v-display { font-size: var(--v-t-2xl); } .hero__copy { bottom: clamp(3.5rem, 10vh, 6rem); } }
   @media (max-width: 860px) {
     .hero__back img { object-position: 50% 62%; }
@@ -310,21 +312,26 @@
   .close__inner .v-display { margin-bottom: var(--v-5); }
   .close__inner .v-lede { max-width: 40ch; }
   .close__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
-  .close__tel { font-family: var(--v-font-display); font-size: var(--v-t-xl); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; color: var(--v-ink); letter-spacing: .01em; }
   .close__hint { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 44ch; }
   .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); padding-top: var(--v-2); }
   .close__meta b { color: var(--v-ink); font-weight: 500; display: block; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; margin-bottom: .2em; }
+  /* фото хозяина над «Принимаем заказы»: та же полароидная подача, что карточка в hero */
+  .close__seller { width: min(100%, 15rem); margin: 0 0 var(--v-3); padding: .45rem .45rem .6rem; border-radius: calc(var(--v-radius) - 4px);
+    background: var(--v-surface); box-shadow: 0 24px 48px rgb(8 4 12 / .5), var(--v-edge); transform: rotate(-2deg); }
+  .close__seller img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: calc(var(--v-radius) - 7px); display: block; }
+  .close__seller figcaption { margin-top: .55rem; font-size: var(--v-t-xs); line-height: 1.35; color: var(--v-ink-soft); }
+  .close__seller figcaption b { display: block; color: var(--v-ink); font-weight: 500; }
   .foot { display: flex; justify-content: space-between; gap: var(--v-4); padding: var(--v-6) 0 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); flex-wrap: wrap; }
   @media (max-width: 860px) {
     .close { min-height: 0; padding: clamp(5rem, 12vh, 7rem) var(--v-gutter) calc(2.5rem + env(safe-area-inset-bottom)); }
     .close__inner { grid-template-columns: 1fr; gap: var(--v-7); padding-bottom: var(--v-8); }
-    .close__tel { font-size: var(--v-t-lg); }
+    .close__seller { width: min(64vw, 14rem); }
     .foot__more { display: none; }
   }
   /* телефон: текст не мельче 15 px (--v-t-sm на 390 px = 14 px); блок в конце, чтобы не перебивался правилами компонентов */
   @media (max-width: 860px) {
     .hero__tel, .poka__rows p, .sb__rep p, .sb__hint, .price__rows p, .price__terms li, .kc__rep p, .ev__facts span, .ev__hint, .ev__fig figcaption,
-    .reviews__meta, .reviews__rating, .reviews__fact, .close__hint, .close__meta, .foot, .hero__card figcaption { font-size: .95rem; }
+    .reviews__meta, .reviews__rating, .reviews__fact, .close__hint, .close__meta, .foot, .hero__card figcaption, .close__seller figcaption { font-size: .95rem; }
     .bar .v-btn { font-size: .95rem; }
     .v-label, .sb__step, .close__meta b, .price__rows .sum small { font-size: .95rem; }
   }
@@ -391,7 +398,7 @@
 
         <div class="v-copy v-copy--lead hero__copy hero__copy--v" data-v-cue="0 1 0 0" data-v-rise="0">
           <span class="v-label hero__label">Бренд одежды · фото перед отправкой</span>
-          <h1 class="v-display v-display--xl" data-v-kinetic="words">Уличная одежда ЧЕПАЙ: едет как на фото</h1>
+          <h1 class="v-display v-display--xl" data-v-kinetic="words">Одежда, которую не придётся возвращать</h1>
           <p class="v-lede">Фото именно вашей вещи перед отправкой. Состав и плотность ткани в карточке, размерная сетка до заказа, цена финальная при подтверждении.</p>
           <div class="hero__cta">
             <a class="v-btn" href="{{ссылка-записи}}" rel="noopener">Заказать вещь</a>
@@ -575,12 +582,16 @@
             <p class="v-lede">Ответим наличием, составом и ценой. Фото вашей вещи придёт в тот же чат перед отправкой.</p>
             <div class="close__cta">
               <a class="v-btn" href="{{ссылка-записи}}" rel="noopener" data-v-magnet="0.22" data-v-rise="0">Заказать вещь</a>
-              <a class="close__tel" href="tel:{{телефон}}">{{телефон}}</a>
+              <a class="hero__tel" href="tel:{{телефон}}">или позвоните <b>{{телефон}}</b></a>
             </div>
             <p class="close__hint">Не знаете размер – пришлите мерки, подскажем по сетке. Не любите писать – звоните.</p>
           </div>
           <div class="close__meta" data-v-in data-v-stagger="60">
-            <span><b>Принимаем заказы</b>{{часы}}</span>
+            <figure class="close__seller">
+              <img src="assets/seller.webp" alt="Хозяин бренда ЧЕПАЙ за столом со стопкой готовых худи" width="900" height="1200" loading="lazy" decoding="async">
+              <figcaption><b>Хозяин магазина</b>отвечает на заказы лично</figcaption>
+            </figure>
+            <span><b>Принимаем заказы</b>с 9:00 до 20:00</span>
             <span><b>Доставка</b>СДЭК и Почта по России · курьером по городу</span>
           </div>
         </div>
